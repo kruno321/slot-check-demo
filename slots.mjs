@@ -3,5 +3,5 @@
 export function overlaps(a, b) {
   const start = Math.max(a.start, b.start);
   const end = Math.min(a.end, b.end);
-  return start <= end;
+  return start < end;
 }

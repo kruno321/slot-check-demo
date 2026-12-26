@@ -15,3 +15,9 @@ test('one slot contains the other', () => {
 test('a gap between slots', () => {
   assert.equal(overlaps(slot, { start: 615, end: 630 }), false);
 });
+
+test('back-to-back slots are allowed in either order', () => {
+  const next = { start: 600, end: 660 };
+  assert.equal(overlaps(slot, next), false);
+  assert.equal(overlaps(next, slot), false);
+});
